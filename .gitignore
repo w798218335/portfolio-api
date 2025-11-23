@@ -1,0 +1,19 @@
+# Node.js依赖包
+node_modules/
+
+# 环境变量文件
+.env
+
+# npm/yarn生成的文件
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 日志文件（如果项目有生成的话）
+*.log
+
+# IDE/编辑器配置（可选，根据自己使用的工具添加）
+.idea/
+.vscode/
+*.swp
+*.swo
